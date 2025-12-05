@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"><meta name="viewport" content="width=device-width"><title>https://euro-xchange.netlify.app/</title><link rel="stylesheet" type="text/css" href="resource://content-accessible/viewsource.css"></head><body id="viewsource" style="tab-size: 4"><span id="line1"><span></span><span class="doctype">&lt;!DOCTYPE html&gt;</span><span>
+</span></span><span id="line2"><span></span><span>&lt;<span class="start-tag">html</span> <span class="attribute-name">lang</span>="<a class="attribute-value">en</a>"&gt;</span><span>
+</span></span><span id="line3"><span></span><span>&lt;<span class="start-tag">head</span>&gt;</span><span>
+</span></span><span id="line4"><span></span><span>&lt;<span class="start-tag">meta</span> <span class="attribute-name">charset</span>="<a class="attribute-value">UTF-8</a>"&gt;</span><span>
+</span></span><span id="line5"><span></span><span>&lt;<span class="start-tag">meta</span> <span class="attribute-name">name</span>="<a class="attribute-value">viewport</a>" <span class="attribute-name">content</span>="<a class="attribute-value">width=device-width, initial-scale=1.0</a>"&gt;</span><span>
+</span></span><span id="line6"><span></span><span>&lt;<span class="start-tag">title</span>&gt;</span><span>BGN/EUR Calculator</span><span>&lt;/<span class="end-tag">title</span>&gt;</span><span>
+</span></span><span id="line7"><span></span><span>&lt;<span class="start-tag">style</span>&gt;</span><span>
+</span></span><span id="line8"><span>  body {
+</span></span><span id="line9"><span>    font-family: sans-serif;
+</span></span><span id="line10"><span>    max-width: 400px;
+</span></span><span id="line11"><span>    margin: 20px auto;
+</span></span><span id="line12"><span>    padding: 10px;
+</span></span><span id="line13"><span>  }
+</span></span><span id="line14"><span>  h2 {
+</span></span><span id="line15"><span>    text-align: center;
+</span></span><span id="line16"><span>  }
+</span></span><span id="line17"><span>  .row {
+</span></span><span id="line18"><span>    display: flex;
+</span></span><span id="line19"><span>    justify-content: space-between;
+</span></span><span id="line20"><span>    margin: 8px 0;
+</span></span><span id="line21"><span>  }
+</span></span><span id="line22"><span>  label {
+</span></span><span id="line23"><span>    flex: 1;
+</span></span><span id="line24"><span>  }
+</span></span><span id="line25"><span>  input {
+</span></span><span id="line26"><span>    flex: 1;
+</span></span><span id="line27"><span>    padding: 6px;
+</span></span><span id="line28"><span>    font-size: 1em;
+</span></span><span id="line29"><span>    text-align: right;
+</span></span><span id="line30"><span>  }
+</span></span><span id="line31"><span>  input[readonly] {
+</span></span><span id="line32"><span>    background-color: #f3f3f3;
+</span></span><span id="line33"><span>  }
+</span></span><span id="line34"><span>  button {
+</span></span><span id="line35"><span>    width: 100%;
+</span></span><span id="line36"><span>    padding: 10px;
+</span></span><span id="line37"><span>    margin-top: 12px;
+</span></span><span id="line38"><span>    font-size: 1em;
+</span></span><span id="line39"><span>    background-color: #007bff;
+</span></span><span id="line40"><span>    color: white;
+</span></span><span id="line41"><span>    border: none;
+</span></span><span id="line42"><span>    border-radius: 8px;
+</span></span><span id="line43"><span>  }
+</span></span><span id="line44"><span>  button:hover {
+</span></span><span id="line45"><span>    background-color: #0056b3;
+</span></span><span id="line46"><span>  }
+</span></span><span id="line47"><span></span><span>&lt;/<span class="end-tag">style</span>&gt;</span><span>
+</span></span><span id="line48"><span></span><span>&lt;/<span class="end-tag">head</span>&gt;</span><span>
+</span></span><span id="line49"><span></span><span>&lt;<span class="start-tag">body</span>&gt;</span><span>
+</span></span><span id="line50"><span>  </span><span>&lt;<span class="start-tag">h2</span>&gt;</span><span>BGN / EUR Калкулатор</span><span>&lt;/<span class="end-tag">h2</span>&gt;</span><span>
+</span></span><span id="line51"><span>
+</span></span><span id="line52"><span>  </span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">class</span>="<a class="attribute-value">row</a>"&gt;</span><span>
+</span></span><span id="line53"><span>    </span><span>&lt;<span class="start-tag">label</span> <span class="attribute-name">for</span>="<a class="attribute-value">priceBGN</a>"&gt;</span><span>Цена (BGN):</span><span>&lt;/<span class="end-tag">label</span>&gt;</span><span>
+</span></span><span id="line54"><span>    </span><span>&lt;<span class="start-tag">input</span> <span class="attribute-name">id</span>="<a class="attribute-value">priceBGN</a>" <span class="attribute-name">type</span>="<a class="attribute-value">text</a>" <span class="attribute-name">inputmode</span>="<a class="attribute-value">decimal</a>" <span class="attribute-name">pattern</span>="<a class="attribute-value">[0-9.]*</a>"&gt;</span><span>
+</span></span><span id="line55"><span>  </span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line56"><span>  </span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">class</span>="<a class="attribute-value">row</a>"&gt;</span><span>
+</span></span><span id="line57"><span>    </span><span>&lt;<span class="start-tag">label</span> <span class="attribute-name">for</span>="<a class="attribute-value">priceEUR</a>"&gt;</span><span>Цена (EUR):</span><span>&lt;/<span class="end-tag">label</span>&gt;</span><span>
+</span></span><span id="line58"><span>    </span><span>&lt;<span class="start-tag">input</span> <span class="attribute-name">id</span>="<a class="attribute-value">priceEUR</a>" <span class="attribute-name">type</span>="<a class="attribute-value">text</a>" <span class="attribute-name">inputmode</span>="<a class="attribute-value">decimal</a>" <span class="attribute-name">pattern</span>="<a class="attribute-value">[0-9.]*</a>"&gt;</span><span>
+</span></span><span id="line59"><span>  </span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line60"><span>
+</span></span><span id="line61"><span>  </span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">class</span>="<a class="attribute-value">row</a>"&gt;</span><span>
+</span></span><span id="line62"><span>    </span><span>&lt;<span class="start-tag">label</span> <span class="attribute-name">for</span>="<a class="attribute-value">paidBGN</a>"&gt;</span><span>Платено (BGN):</span><span>&lt;/<span class="end-tag">label</span>&gt;</span><span>
+</span></span><span id="line63"><span>    </span><span>&lt;<span class="start-tag">input</span> <span class="attribute-name">id</span>="<a class="attribute-value">paidBGN</a>" <span class="attribute-name">type</span>="<a class="attribute-value">text</a>" <span class="attribute-name">inputmode</span>="<a class="attribute-value">decimal</a>" <span class="attribute-name">pattern</span>="<a class="attribute-value">[0-9.]*</a>"&gt;</span><span>
+</span></span><span id="line64"><span>  </span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line65"><span>  </span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">class</span>="<a class="attribute-value">row</a>"&gt;</span><span>
+</span></span><span id="line66"><span>    </span><span>&lt;<span class="start-tag">label</span> <span class="attribute-name">for</span>="<a class="attribute-value">paidEUR</a>"&gt;</span><span>Платено (EUR):</span><span>&lt;/<span class="end-tag">label</span>&gt;</span><span>
+</span></span><span id="line67"><span>    </span><span>&lt;<span class="start-tag">input</span> <span class="attribute-name">id</span>="<a class="attribute-value">paidEUR</a>" <span class="attribute-name">type</span>="<a class="attribute-value">text</a>" <span class="attribute-name">inputmode</span>="<a class="attribute-value">decimal</a>" <span class="attribute-name">pattern</span>="<a class="attribute-value">[0-9.]*</a>"&gt;</span><span>
+</span></span><span id="line68"><span>  </span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line69"><span>
+</span></span><span id="line70"><span>  </span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">class</span>="<a class="attribute-value">row</a>"&gt;</span><span>
+</span></span><span id="line71"><span>    </span><span>&lt;<span class="start-tag">label</span> <span class="attribute-name">for</span>="<a class="attribute-value">changeBGN</a>"&gt;</span><span>Ресто (BGN):</span><span>&lt;/<span class="end-tag">label</span>&gt;</span><span>
+</span></span><span id="line72"><span>    </span><span>&lt;<span class="start-tag">input</span> <span class="attribute-name">id</span>="<a class="attribute-value">changeBGN</a>" <span class="attribute-name">type</span>="<a class="attribute-value">text</a>" <span class="attribute-name">readonly</span>&gt;</span><span>
+</span></span><span id="line73"><span>  </span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line74"><span>  </span><span>&lt;<span class="start-tag">div</span> <span class="attribute-name">class</span>="<a class="attribute-value">row</a>"&gt;</span><span>
+</span></span><span id="line75"><span>    </span><span>&lt;<span class="start-tag">label</span> <span class="attribute-name">for</span>="<a class="attribute-value">changeEUR</a>"&gt;</span><span>Ресто (EUR):</span><span>&lt;/<span class="end-tag">label</span>&gt;</span><span>
+</span></span><span id="line76"><span>    </span><span>&lt;<span class="start-tag">input</span> <span class="attribute-name">id</span>="<a class="attribute-value">changeEUR</a>" <span class="attribute-name">type</span>="<a class="attribute-value">text</a>" <span class="attribute-name">readonly</span>&gt;</span><span>
+</span></span><span id="line77"><span>  </span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line78"><span>
+</span></span><span id="line79"><span>  </span><span>&lt;<span class="start-tag">button</span> <span class="attribute-name">id</span>="<a class="attribute-value">clearBtn</a>"&gt;</span><span>Изчисти</span><span>&lt;/<span class="end-tag">button</span>&gt;</span><span>
+</span></span><span id="line80"><span>
+</span></span><span id="line81"><span>    </span><span>&lt;<span class="start-tag">div</span>&gt;</span><span>
+</span></span><span id="line82"><span>      </span><span>&lt;<span class="start-tag">br</span>&gt;</span><span>
+</span></span><span id="line83"><span>        </span><span>&lt;<span class="start-tag">b</span>&gt;</span><span>Упътване:</span><span>&lt;/<span class="end-tag">b</span>&gt;</span><span>
+</span></span><span id="line84"><span>         </span><span>&lt;<span class="start-tag">p</span>&gt;</span><span>
+</span></span><span id="line85"><span>            Въведете цената в едно от полетата в лева или в евро. Второто поле ще се попълни автоматично.
+</span></span><span id="line86"><span>            По същия начин въведете сумата платена от клиента. Рестото ще бъде автоматично изчислено в лева и в евро.
+</span></span><span id="line87"><span>            Ако полето за ресто е оцветено в червено това значи, че цената е по-висока от платената сума.
+</span></span><span id="line88"><span>         </span><span>&lt;/<span class="end-tag">p</span>&gt;</span><span>
+</span></span><span id="line89"><span>        </span><span>&lt;<span class="start-tag">p</span>&gt;</span><span></span><span>&lt;<span class="start-tag">b</span>&gt;</span><span>
+</span></span><span id="line90"><span>            Програмата работи при курс: 1.95583 лева за 1 евро.</span><span>&lt;/<span class="end-tag">b</span>&gt;</span><span>
+</span></span><span id="line91"><span>        </span><span>&lt;/<span class="end-tag">p</span>&gt;</span><span>
+</span></span><span id="line92"><span>
+</span></span><span id="line93"><span>  </span><span>&lt;/<span class="end-tag">div</span>&gt;</span><span>
+</span></span><span id="line94"><span></span><span>&lt;<span class="start-tag">script</span>&gt;</span><span>
+</span></span><span id="line95"><span>const rateBGN = 1.95583;
+</span></span><span id="line96"><span>const rateEUR = 0.51129;
+</span></span><span id="line97"><span>
+</span></span><span id="line98"><span>const priceBGN = document.getElementById('priceBGN');
+</span></span><span id="line99"><span>const priceEUR = document.getElementById('priceEUR');
+</span></span><span id="line100"><span>const paidBGN = document.getElementById('paidBGN');
+</span></span><span id="line101"><span>const paidEUR = document.getElementById('paidEUR');
+</span></span><span id="line102"><span>const changeBGN = document.getElementById('changeBGN');
+</span></span><span id="line103"><span>const changeEUR = document.getElementById('changeEUR');
+</span></span><span id="line104"><span>const clearBtn = document.getElementById('clearBtn');
+</span></span><span id="line105"><span>
+</span></span><span id="line106"><span>function sanitizeInput(value) {
+</span></span><span id="line107"><span>  return value.replace(/[^0-9.]/g, '');
+</span></span><span id="line108"><span>}
+</span></span><span id="line109"><span>
+</span></span><span id="line110"><span>function calculateChange() {
+</span></span><span id="line111"><span>  const pBGN = parseFloat(priceBGN.value);
+</span></span><span id="line112"><span>  const pEUR = parseFloat(priceEUR.value);
+</span></span><span id="line113"><span>  const payBGN = parseFloat(paidBGN.value);
+</span></span><span id="line114"><span>  const payEUR = parseFloat(paidEUR.value);
+</span></span><span id="line115"><span>
+</span></span><span id="line116"><span>  if (isNaN(pBGN) || isNaN(payBGN)) {
+</span></span><span id="line117"><span>    changeBGN.value = '';
+</span></span><span id="line118"><span>    changeEUR.value = '';
+</span></span><span id="line119"><span>    changeBGN.style.backgroundColor = '';
+</span></span><span id="line120"><span>    changeEUR.style.backgroundColor = '';
+</span></span><span id="line121"><span>    return;
+</span></span><span id="line122"><span>  }
+</span></span><span id="line123"><span>
+</span></span><span id="line124"><span>  const chBGN = payBGN - pBGN;
+</span></span><span id="line125"><span>  const chEUR = payEUR - pEUR;
+</span></span><span id="line126"><span>
+</span></span><span id="line127"><span>  changeBGN.value = chBGN.toFixed(2);
+</span></span><span id="line128"><span>  changeEUR.value = chEUR.toFixed(2);
+</span></span><span id="line129"><span>
+</span></span><span id="line130"><span>  if (chBGN </span><span>&lt; </span><span>0 || chEUR </span><span>&lt; </span><span>0) {
+</span></span><span id="line131"><span>    changeBGN.style.backgroundColor = 'salmon';
+</span></span><span id="line132"><span>    changeEUR.style.backgroundColor = 'salmon';
+</span></span><span id="line133"><span>  } else {
+</span></span><span id="line134"><span>    changeBGN.style.backgroundColor = 'white';
+</span></span><span id="line135"><span>    changeEUR.style.backgroundColor = 'white';
+</span></span><span id="line136"><span>  }
+</span></span><span id="line137"><span>}
+</span></span><span id="line138"><span>
+</span></span><span id="line139"><span>function updateField(source) {
+</span></span><span id="line140"><span>  if (source === priceBGN) {
+</span></span><span id="line141"><span>    priceBGN.value = sanitizeInput(priceBGN.value);
+</span></span><span id="line142"><span>    if (priceBGN.value !== '') priceEUR.value = (parseFloat(priceBGN.value) * rateEUR).toFixed(2);
+</span></span><span id="line143"><span>  }
+</span></span><span id="line144"><span>  if (source === priceEUR) {
+</span></span><span id="line145"><span>    priceEUR.value = sanitizeInput(priceEUR.value);
+</span></span><span id="line146"><span>    if (priceEUR.value !== '') priceBGN.value = (parseFloat(priceEUR.value) * rateBGN).toFixed(2);
+</span></span><span id="line147"><span>  }
+</span></span><span id="line148"><span>  if (source === paidBGN) {
+</span></span><span id="line149"><span>    paidBGN.value = sanitizeInput(paidBGN.value);
+</span></span><span id="line150"><span>    if (paidBGN.value !== '') paidEUR.value = (parseFloat(paidBGN.value) * rateEUR).toFixed(2);
+</span></span><span id="line151"><span>  }
+</span></span><span id="line152"><span>  if (source === paidEUR) {
+</span></span><span id="line153"><span>    paidEUR.value = sanitizeInput(paidEUR.value);
+</span></span><span id="line154"><span>    if (paidEUR.value !== '') paidBGN.value = (parseFloat(paidEUR.value) * rateBGN).toFixed(2);
+</span></span><span id="line155"><span>  }
+</span></span><span id="line156"><span>  calculateChange();
+</span></span><span id="line157"><span>}
+</span></span><span id="line158"><span>
+</span></span><span id="line159"><span>function clearFields() {
+</span></span><span id="line160"><span>  [priceBGN, priceEUR, paidBGN, paidEUR, changeBGN, changeEUR].forEach(f =&gt; f.value = '');
+</span></span><span id="line161"><span>  changeBGN.style.backgroundColor = '';
+</span></span><span id="line162"><span>  changeEUR.style.backgroundColor = '';
+</span></span><span id="line163"><span>  priceBGN.focus();
+</span></span><span id="line164"><span>}
+</span></span><span id="line165"><span>
+</span></span><span id="line166"><span>clearBtn.addEventListener('click', clearFields);
+</span></span><span id="line167"><span>[priceBGN, priceEUR, paidBGN, paidEUR].forEach(el =&gt; {
+</span></span><span id="line168"><span>  el.addEventListener('input', e =&gt; updateField(e.target));
+</span></span><span id="line169"><span>});
+</span></span><span id="line170"><span></span><span>&lt;/<span class="end-tag">script</span>&gt;</span><span>
+</span></span><span id="line171"><span></span><span>&lt;/<span class="end-tag">body</span>&gt;</span><span>
+</span></span><span id="line172"><span></span><span>&lt;/<span class="end-tag">html</span>&gt;</span><span>
+</span></span><span id="line173"><span></span></span></body></html>
